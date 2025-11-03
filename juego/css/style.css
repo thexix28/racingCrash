@@ -1,0 +1,218 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Orbitron', sans-serif;
+
+    
+
+}
+/*BODY*/
+body{
+    background-color: #000 ;
+    overflow: hidden;
+}
+/*HEADER*/
+.header{
+    position: absolute  ;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px 40px;
+    background-color: rgb(9, 88, 138);
+    color: #fff;  
+ 
+}
+
+.header p{
+  text-align: center;
+ 
+}
+.header img{
+float: left;
+}
+.img-logo-empresa{
+    height: 50px;
+   cursor: pointer;
+   margin:   0 30px  0 0 ;
+   padding-right: 20px;
+   border-right: solid 1px #fff;
+}
+.img-logo-juego{
+    height: 50px;
+    cursor: pointer;
+}
+.btn-header{
+    float: right;
+}
+.btn-header .btn-cerrarSesion{
+width: 150px;
+height: 50px;
+background: transparent;
+border: 2px solid #fff;
+outline: none;
+border-radius: 6px;
+cursor: pointer;
+font-size: 1.1em;
+color: #fff;
+font-weight: 500;
+margin-left: 40px;
+transition: .5s;
+
+}
+
+.btn-header .btn-cerrarSesion:hover{
+background: #fff;
+color: #162938;
+
+}
+
+/*MENSAJE INICIAL*/
+.mensaje-inicio {
+  position: fixed;
+  top: 41%;
+  left: 50%;
+  width: 650px;
+  height: 500px;
+  transform: translate(-50%, -40%);
+  background: #464545;
+  color: #fff;
+  padding: 20px;
+  border: 4px solid #e74c3c;
+  border-radius: 10px;
+  display: block;
+  text-align: center; 
+    line-height: 20;
+    font-size: 24px;
+}
+
+.btn-jugar{
+  width: 250px;
+  height: 50px;
+  background: transparent;
+  border: 2px solid #fff;
+  outline: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1.1em;
+  color: #fff;
+  font-weight: 500;
+  transition: .5s;
+  
+  }
+  .btn-jugar:hover{
+    background: #fff;
+    color: #162938;
+    
+    }
+/*MENSAJE FINAL*/
+
+.mensaje-final {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: 70vh;
+  height: 60vh;
+  transform: translate(-50%, -40%);
+  background: #464545;
+  color: #fff;
+  border: 4px solid #e74c3c;
+  padding: 20px;
+  padding-top: 70px;
+  border-radius: 10px;
+  display: none;
+  text-align: center; 
+    line-height: 3;
+    font-size: 24px;
+}
+
+.btn-volver-jugar{
+  width: 250px;
+  height: 50px;
+  background: transparent;
+  border: 2px solid #fff;
+  outline: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1.1em;
+  color: #fff;
+  font-weight: 500;
+  transition: .5s;
+  
+  }
+
+  .btn-volver-jugar:hover{
+    background: #fff;
+    color: #162938;
+    
+    }
+/*JUEGO*/
+
+.contenedor{
+  height: 615px;
+  
+}
+
+.contenedor-canvas{
+    display: grid ;
+    grid-template-columns: 50% 50%;
+    width: 800px;
+    margin-left: 20px;
+    padding-left: 70px;
+    margin-top: 90px;
+}
+
+.pista-guia{
+  display: block;
+  
+ 
+}
+.pista-principal {
+    display: block;
+    background-color: greenyellow;
+    border-left:  5px solid brown;
+    border-right:  5px solid brown;
+  }
+
+
+  .contenedor-pts {
+    position:relative;
+    left: 40%;
+    bottom: 500px;
+    font-size: 30px;
+    color: #fff;
+    text-align: center;
+  }
+
+
+
+  .contenedor-velocidad {
+    position:relative;
+    left: 40%;
+    bottom: 360px;
+    font-size: 30px;
+    color: #fff;
+    text-align: center;
+  }
+
+  .contenedor-gasolina{
+    position: relative;
+    left: 80%;
+    bottom:250px;
+    width: 250px;
+    font-size: 30px;
+    color: #fff;
+    text-align: center;
+    
+}
+
+.gasolina-info{
+      padding: 10px;
+      margin-bottom: 10px;
+    border: solid 3px red;
+  }
+
+  .imagenes {
+    display: none;
+  }
+

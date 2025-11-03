@@ -1,0 +1,56 @@
+{
+    "name": "Racing crash",
+    "short_name": "Racing crash",
+    "description": "este es un juego individual donde tienes que sumar la mayor cantidad de puntos sin chocarte, bienvenido a Racing crash",
+    "background_color": "#000",
+    "theme_color": "#09588A",
+    "orientation": "portrait",
+    "display": "standalone",
+    "start_url": "./?utm_source=web_app_manifest",
+    "scope": "./",
+    "lang": "es",
+    "icons": [
+     
+      {
+        "src": "./juego/img/logo-juego-512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "form_factor": "wide"
+      },
+      {
+        "src": "./juego/img/logo-juego-256.png",
+        "sizes": "256x256",
+        "type": "image/png"
+      },
+      {
+        "src": "./juego/img/logo-juego-128.png",
+        "sizes": "128x128",
+        "type": "image/png"
+      },
+      {
+        "src": "./juego/img/logo-juego-64.png",
+        "sizes": "64x64",
+        "type": "image/png"
+      },
+      {
+        "src": "./juego/img/logo-juego-32.png",
+        "sizes": "32x32",
+        "type": "image/png"
+      },
+      {
+        "src": "./juego/img/logo-juego-24.png",
+        "sizes": "24x24",
+        "type": "image/png"
+      }
+    ],
+    "screenshots": [
+  
+       
+    {
+        "src": "./juego/img/logo-juego-512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "form_factor": "wide"
+    }
+]
+}

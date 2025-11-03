@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="/inicio-sesion/css/estiloslogin.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <link rel="shortcut icon" type="image/png" href="/inicio-sesion/img/logo.jpg">
+    <script src="/inicio-sesion/js/login.js" type="module"></script>
+    <script src="/inicio-sesion/js/animacion.js" type = "module"></script>
+    <title>Login - Racing Crash</title>
+</head>
+
+<body>
+<!--INICIO SESION-->
+    <div class="container" id="container">
+        <!--REGISTRO-->
+        <div class="form-container sign-up">
+            <form id="signup-form">
+                <h1>Crear Cuenta</h1>
+                <span>Usar email para registro</span>
+                <input type="text" id="signup-name" placeholder="Nombre" pattern="[A-Za-z]+" required>
+                <input type="text" id="signup-lastname" placeholder="Apellido" pattern="[A-Za-z]+" required>
+                <div type= "file" accept= ".jpg,.png,.gif" id= "dragAndDrop" class="dragAndDrop" >
+                    <h2>Ingrese un documento para validar su perfil.</h2>
+                </div>
+                <input type="email" id="signup-email" placeholder="Email" required>
+                <input type="password" id="signup-password" placeholder="Contraseña" required>
+                <input type="text" id="signup-username" placeholder="Nombre de usuario" required>
+                <button type="submit">Crear Cuenta</button>
+            </form>
+        </div>
+        <div class="form-container sign-in">
+            <!--INICIAR SESION-->
+            <form id="login-form" >
+                <h1>Iniciar Sesión</h1>     
+                <span>Contraseña del Email</span>
+                <input type="email" placeholder="Email" id="login-email" required>
+                <input type="password" placeholder="Contraseña" id="login-password" required>
+                <div class="social-icons">
+                    <a href="#" id="googleLogin"  class="icon"><i class="fa-brands fa-google-plus-g"></i></a>
+                    <a href="#" class="icon"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="icon"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" class="icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+                <a href="#">Se te olvidó tu contraseña?</a>
+                <div>
+                <button  type="submit">Iniciar Sesión</button> 
+                <a href="index-juego.html"></a>
+                </div>
+                <button class= "logged-in" type="submit" id="logout">Cerrar Sesión</button>
+
+            </form>
+        </div>
+        <div class="toggle-container">
+            <div class="toggle">
+                <div class="toggle-panel toggle-left">
+                    <h1>Bienvenido de Vuelta!</h1>
+                    <p>Ingresar sus datos personales para obtener acceso al Juego!</p>
+                    <button class="hidden" id="login">Iniciar Sesión</button>
+                </div>
+                <div class="toggle-panel toggle-right">
+                    <h1>Hola, jugador!</h1>
+                    <p>Registrate e ingresa tus datos personales para disfrutar de nuestro nuevo juego!</p>
+                    <button class="hidden" id="register">Registrarse</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+</body>
+</html>

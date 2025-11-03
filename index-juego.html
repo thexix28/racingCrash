@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#F0DB4F">
+    <meta name="MobileOptimized" content="width">
+    <meta name="HandheldFriendly" content="true">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Racing Crash</title>
+    <link rel="manifest" href="./manifest.json">
+    <link rel="stylesheet" href="/juego/css/style.css">
+    <link rel="shortcut icon" type="image/png" href="/juego/img/logo-juego.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!--ENCABEZADO-->
+    <header class="header">
+        <img src="/juego/img/logo-empresa.jpg" alt="" class="img-logo-empresa">
+        <img src="/juego/img/logo-juego.jpg" alt="" class="img-logo-juego">
+        <p>Universidad Nueva Esparta, Programacion V,  Alumnos: Carlos Prepo, Jesus Romero</p>
+      
+       <div class="btn-header">    
+           <button class="btn-cerrarSesion" id="btn-cerrarSesion">Cerrar Sesion</button>
+        </div>
+    </header>
+ <!--IMAGENES CANVAS-->
+    <div class="imagenes">
+        <img id="img-jugador" src="/juego/img/jugador.png" alt="">
+        <img id="img-pista" src="/juego/img/pista.png" alt="">
+        <img id="img-enemigo1" src="/juego/img/enemigo1.png" alt="">
+        <img id="img-enemigo2" src="/juego/img/enemigo2.png" alt="">
+        <img id="img-arbol" src="/juego/img/arbol.png" alt="">
+       <img  id="img-charco" src="/juego/img/charco.png" alt="">
+        <img id="img-bandera-fin" src="/juego/img/bandera-inicio-fin.png" alt="">
+        <img id="img-bandera-inicio" src="/juego/img/bandera-inicio-fin.png" alt="">
+        <img id="img-bandera-inicio-medio" src="/juego/img/bandera-inicio.png" alt="">
+        <img id="img-bandera-fin-medio" src="/juego/img/bandera-fin.png" alt="">
+        <img id="img-explosion"  src="/juego/img/explosion.png" alt="">
+        <img id="img-pista-guia" src="/juego/img/pista-guia.png" alt="">
+
+      </div>
+
+
+<!--JUEGO-->
+
+      <div id="juego">
+        <div class="contenedor">
+    <!--MENSAJE FINAL-->
+
+          <div id="mensaje-final" class="mensaje-final">
+            <h1>Juego Finalizado</h1>
+            <p>Puntuación: <span id="puntuacion-final"></span></p>
+            <button class="btn-volver-jugar" id="btn-volver-jugar">Volver a jugar</button>
+          </div>
+
+           <!--MENSAJE INICIAL-->
+
+          <div id="mensaje-inicial" class="mensaje-inicio">
+            <button id='btn-jugar' class="btn-jugar">Jugar</button>
+        </div>
+
+        <div class="contenedor-canvas">
+           <!--CANVAS PISTA GUIA-->
+          <canvas class="pista-guia" id="canvas-guia" width="200" height="615"></canvas>
+          <!--CANVAS PISTA PRINCIPAL-->
+                <canvas class="pista-principal" id="canvas"></canvas>
+
+            </div>
+
+            <div class="contenedor-pts">
+              
+              <div id="pts">pts 0</div>
+
+            </div>
+
+          <div class="contenedor-velocidad">
+            <div class="velocidad-info">
+              <div id="velocidad"></div>
+              <div>&nbsp;km/h</div>
+            </div>
+          </div>
+          <div class="contenedor-gasolina">
+            <div class="gasolina-info">
+
+                <div>Combustible</div>
+                
+            </div>
+            <div id="combustible"></div>
+        </div>
+        </div>
+      </div>
+
+</body>
+<script src="/juego/js/configuracion.js" defer></script>
+<script src="/juego/js/actores.js" defer></script>
+<script src="/juego/js/ayudadores.js" defer></script>
+<script src="/juego/js/pista.js" defer></script>
+<script src="/juego/js/index.js"defer></script>
+
+</html>
